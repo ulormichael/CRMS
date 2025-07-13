@@ -1,0 +1,74 @@
+.Banner {
+    margin: 0px 120px;
+    margin-top: 270px;
+}
+
+.Banner-text {
+    color: #ff4500;
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 60px;
+    float: right;
+}
+
+.banner-explore {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    margin-top: 360px;
+    padding: 4px 20px;
+    padding-left: 30px;
+    border-radius: 60px;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.banner-explore img {
+    width: 50px;
+    height: 50px;
+}
+
+.banner-explore p {
+    color: #292929;
+    font-size: 20px;
+    font-weight: 500;
+    display: flex;
+    padding-top: 12px;
+}
+
+.Banner-dot-play {
+    margin-top: 120px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.Banner-dots {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    list-style: none;
+}
+
+.banner-dot {
+    width: 15px;
+    height: 15px;
+    background: #fff;
+    border-radius: 7.5px;
+    cursor: pointer;
+}
+
+.banner-dot.orange {
+    background: #ff4500;
+}
+
+.banner-play {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.banner-play p{
+    color: #fff;
+    font-size: 19px;
+}
